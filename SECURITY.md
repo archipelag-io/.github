@@ -24,10 +24,13 @@ Instead, email **security@archipelag.io** with:
 
 This policy applies to all public repositories in the [archipelag-io](https://github.com/archipelag-io) organization:
 
-- `website`
-- `archipelag-python`
-- `archipelag-js`
-- `api-docs`
+- `island`
+- `island-cli`
+- `archipelagio-python`
+- `archipelagio-js`
+- `api.archipelag.io`
+- `archipelag.io`
+- `wasm-cargos`
 
 ## Supported Versions
 
