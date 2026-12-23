@@ -4,7 +4,7 @@ Thanks for your interest in contributing! Archipelag.io is currently in **open b
 
 ## Ways to Contribute
 
-- **Report bugs** — [Open an issue](https://github.com/archipelag-io/website/issues) on the relevant repository
+- **Report bugs** — [Open an issue](https://github.com/archipelag-io/archipelag.io/issues) on the relevant repository
 - **Suggest features** — Use the feature request issue template
 - **Improve documentation** — Fix typos, clarify explanations, add examples
 - **Submit code** — Bug fixes, improvements, new features
@@ -42,7 +42,7 @@ Follow the conventions already established in each repository:
 
 ## Repository Visibility
 
-Some repositories (coordinator, node agent, mobile agents, infrastructure) are private during the beta period. They will open up over time as the platform stabilizes.
+Some repositories (coordinator, mobile agents, infrastructure) are private during the beta period. They will open up over time as the platform stabilizes.
 
 ## Code of Conduct
 
